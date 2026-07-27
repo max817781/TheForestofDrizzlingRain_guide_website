@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>霧雨飄散之森 - 官方繁中攻略網</title>
+    <meta name="description" content="霧雨飄散之森 (Kirisame ga Furu Mori) 官方攻略、故事、角色介紹繁體中文版。">
+    <!-- Google Fonts: Noto Serif TC for a slightly spooky/elegant feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <h1 class="loading-text">來...喝水吧 💧</h1>
+    </div>
+
+    <!-- Background Canvas -->
+    <canvas id="rain-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">霧雨飄散之森</div>
+        <ul class="nav-links">
+            <li style="display: flex; align-items: center;">
+                <button id="bgm-toggle" style="background: none; border: none; cursor: pointer; font-size: 1.5rem; color: var(--accent-color); transition: transform 0.3s;" title="播放/暫停音樂">🔇</button>
+            </li>
+            <li><a href="#home">首頁</a></li>
+            <li><a href="#story">物語</a></li>
+            <li><a href="#characters">登場人物</a></li>
+            <li><a href="#guide">全攻略</a></li>
+            <li><a href="https://www.gamemaga.jp/kirisame/capture.html#01" target="_blank" rel="noopener noreferrer">日本原攻略網站</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content glass-panel">
+            <h1>霧雨飄散之森</h1>
+            <p class="subtitle">完全繁中攻略指南</p>
+            <p>在那裡，是絕對不能前往的——“約定的場所”。</p>
+            <a href="#guide" class="btn">查看全結局條件</a>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section id="story" class="content-section">
+        <div class="container glass-panel fade-in">
+            <h2 class="section-title">物語 <span>Story</span></h2>
+            <div class="text-content">
+                <p>因意外事故失去雙親的女大學生，神崎詩織。<br>
+                成了<strong>天涯孤獨</strong>之身的她，在整理遺物時發現了一張照片。照片裡有著年幼的自己與雙親、一位疑似祖父的人物，以及完全沒聽過的<strong>「阿座河村」</strong>字樣。</p>
+                
+                <p>想去雙親的故鄉看看。<br>
+                如果祖父還在的話，想見面跟他說說話——。<br>
+                在寂寞與期待的驅使下，詩織動身前往了這座村莊。</p>
+
+                <p>在村莊裡等待著她的，是<strong>神祕的史料館</strong>，以及其背後廣闊的深邃森林。還有充滿謎團的管理員——須賀孝太郎。<br>
+                須賀嚴厲地警告詩織，<strong>絕對不准踏入森林一步</strong>。</p>
+
+                <p>然而在某個下著霧雨的夜晚，她卻衝進了森林裡。<br>
+                逐漸甦醒的記憶，以及在周遭迴盪的<strong>「來吧，過來吧」</strong>的聲音……</p>
+
+                <p class="highlight">啊啊，那裡是——<br>詩織絕對不能前往的，“約定的場所”。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Characters Section -->
+    <section id="characters" class="content-section">
+        <div class="container">
+            <h2 class="section-title text-center">登場人物 <span>Characters</span></h2>
+            
+            <div class="character-grid">
+                <!-- Character 1 -->
+                <div class="char-card glass-panel fade-in">
+                    <img src="assets/chara_re_01.png" alt="神崎詩織">
+                    <div class="char-info">
+                        <h3>神崎 詩織 <span>Shiori Kanzaki</span></h3>
+                        <p class="role">為了尋找亡故雙親的過去而造訪村莊的女大學生</p>
+                        <blockquote class="quote">「我會保護你的。」</blockquote>
+                        <p class="desc">性格沉穩，同時也具備開朗與堅強內心的女大學生。原本在都市過著平穩的生活，卻因交通事故失去了雙親，成了孤身一人。為了追尋父母的過往，她踏入了被認為是兩人故鄉的阿座河村。然而——明明有著小時候曾在這裡生活過的痕跡，她卻完全沒有那段記憶。隨著時間推移，詩織逐漸感到困惑與不安。</p>
+                    </div>
+                </div>
+
+                <!-- Character 2 -->
+                <div class="char-card glass-panel fade-in">
+                    <img src="assets/chara_re_03.png" alt="須賀孝太郎">
+                    <div class="char-info">
+                        <h3>須賀 孝太郎 <span>Koutarou Suga</span></h3>
+                        <p class="role">一言不發，總是帶著一把未開鋒日本刀的神祕青年</p>
+                        <blockquote class="quote">「不准進入森林，調查完就立刻回去。」</blockquote>
+                        <p class="desc">在阿座河村史料館擔任管理員的神祕青年。全身穿著黑衣，缺乏表情，總是隨身帶著一把刀的模樣讓人感到有些害怕。而且不知為何，他從不開口說話，總是用筆談來交流。據說從小就和詩織的祖父神崎敬一郎一起生活，但他似乎並不歡迎詩織的到來，甚至禁止她自由外出。</p>
+                    </div>
+                </div>
+
+                <!-- Character 3 -->
+                <div class="char-card glass-panel fade-in">
+                    <img src="assets/chara_re_05.png" alt="佐久間美夜子">
+                    <div class="char-info">
+                        <h3>佐久間 美夜子 <span>Miyako Sakuma</span></h3>
+                        <p class="role">無法融入周遭環境的村莊權貴之女</p>
+                        <blockquote class="quote">「……是村裡的人。而且還是個討厭的公務員喔。」</blockquote>
+                        <p class="desc">感受性強、正值叛逆期的 14 歲中學生。明明是個會把感情寫在臉上的性格，卻對周遭築起了一道「心牆」，無法和任何人打成一片。其實她是阿座河村有權勢人家的女兒，但無論在家裡或學校都顯得格格不入，每天都獨自泡在史料館裡打發時間。這樣的她，卻漸漸開始對詩織敞開心房。然而，就在某一天……。</p>
+                    </div>
+                </div>
+
+                <!-- Character 4 -->
+                <div class="char-card glass-panel fade-in">
+                    <img src="assets/chara_re_07.png" alt="望月洋介">
+                    <div class="char-info">
+                        <h3>望月 洋介 <span>Yousuke Mochizuki</span></h3>
+                        <p class="role">愛操心又溫柔善良的村莊巡警</p>
+                        <blockquote class="quote">「……妳退後一點。」</blockquote>
+                        <p class="desc">駐紮在阿座河村派出所，心地善良且熱心的巡警。因為是從其他地方調派過來的，所以對這裡的風土民情還不是很了解。雖然總是愛操心那逃學的佐久間，卻一直無法讓她敞開心房。儘管如此，他依然保持友善，絕對不會對有困難的人坐視不管，不知道這是出於工作責任，還是他天生的性格——。本身沒有靈感，對於那些靈異現象的傳聞似乎也不太能理解。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Guide Section -->
+    <section id="guide" class="content-section">
+        <div class="container glass-panel fade-in">
+            <h2 class="section-title">全攻略 <span>Strategy Guide</span></h2>
+            <div class="text-content">
+                <div class="alert warning">
+                    <strong>※注意※</strong> 這裡收錄的是影響所有結局走向的核心分歧點（舊版與重製版通用）。如果您不想被劇透，請小心閱讀！
+                </div>
+
+                <h3>（１）神崎家自宅</h3>
+                <ol class="guide-steps">
+                    <li>將掉在地上的文件全部撿起後，調查畫面右側的櫃子取得「小鑰匙」。</li>
+                    <li>使用該鑰匙，打開畫面左側桌上的相簿。</li>
+                    <li>調查畫面上方的壁掛鐘後，離開房間。</li>
+                    <li>確認玄關的門窗、廚房的窗戶、臥室的窗戶是否都已鎖好，接著調查床鋪睡覺。</li>
+                    <li>會被時鐘的聲音吵醒，前往有時鐘的房間並調查時鐘。</li>
+                </ol>
+
+                <br>
+                <h3>（２）抵達阿座河村～夜晚的史料館</h3>
+                <ol class="guide-steps">
+                    <li>調查公車站牌的時間。</li>
+                    <li>進入史料館後會是一片漆黑。首先尋找光源：走到最深處，調查右側的光芒可以撿到鑰匙。用那把鑰匙打開史料館右前方區域的櫃子，取得「油燈」。打開選單點擊使用油燈。</li>
+                    <li>調查 3 樓最右側房間內的繪本。</li>
+                    <li>調查同一個房間右側櫃子的抽屜，取得鑰匙。</li>
+                    <li>打開左邊相鄰的房間，從前方依序調查右邊深處的兩個書櫃。離開房間時會獲得「項鍊 × 3」。</li>
+                    <li>下到 2 樓後，原本被封鎖的右側通道就能通行了。調查深處的門與少女對話，取得鑰匙。</li>
+                    <li>用鑰匙打開 1 樓右側深處的管理員室。調查右下方的櫃子取得鑰匙。</li>
+                    <li>打開 2 樓深處的門，與少女對話。前往 1 樓玄關。</li>
+                    <li>回到 2 樓時，會發現拿著刀的男人（須賀）。接下來的一段時間將無法上到 3 樓。</li>
+                    <li>將項鍊還給 1 樓的服務台（放筆的櫃子旁邊），取得「日曆的碎片」。</li>
+                    <li>根據「日曆的碎片」的提示，打開管理員室裡需要密碼的櫃子，取得「銀色鑰匙」。</li>
+                    <li>進入管理員室上方已經打開的門，從衣櫃中取得鑰匙。</li>
+                    <li>打開 2 樓右側房間裡上鎖的衣櫃，取得「繩子」。</li>
+                    <li>上到 3 樓會觸發事件。逃進右側的房間後，用剛才獲得的「繩子」將門把固定住。</li>
+                    <li>從畫面右側的櫃子取得「壞掉的油燈」，並從窗戶丟出去。</li>
+                    <li>用「銀色鑰匙」打開 1 樓廚房左深處的門並前進。調查深處的行燈與旁邊沉重的蓋子，正準備離開房間時會觸發事件。</li>
+                </ol>
+
+                <br>
+                <h3>（３）史料館探索～搜索佐久間</h3>
+                <ol class="guide-steps">
+                    <li>在管理員室與管理員對話，取得「備用鑰匙」。此後便能打開原本上鎖的房間。</li>
+                    <li>在 2 樓少女躲藏過的房間裡，調查所有發光的櫃子。</li>
+                    <li>在 3 樓最左側房間的櫃子裡調查日記。</li>
+                    <li>回到 1 樓觸發事件，取得「項鍊 × 3」。</li>
+                    <li>與 3 樓的望月巡警對話。</li>
+                    <li>調查 2 樓右側房間、3 樓右側房間、3 樓左側房間。</li>
+                    <li>回到 2 樓，左側房間前會發生異狀，進去調查深處的牆壁。</li>
+                    <li>離開房間，沿著地板的印記走到 1 樓左深處的通道，觸發事件。</li>
+                    <li>從玄關走到外面，穿過庭院左上方的通道進入森林。</li>
+                </ol>
+
+                <br>
+                <h3>（４）森林～地下牢獄</h3>
+                <ol class="guide-steps">
+                    <li>沿著路前進。途中會被怪物追逐，直接往右逃即可。</li>
+                    <li>來到有小神社的區域。務必撿起掉在左側的「生鏽的鐮刀」。</li>
+                    <li>進入小神社，使用「生鏽的鐮刀」破壞深處的牆壁。</li>
+                    <li>穿過牆壁後，區域深處有正在尋找「身體」的怪物。牠不會主動攻擊，但碰到會扣減項鍊數量。</li>
+                    <li>調查右前方房間的衣櫃，取得「牢獄壹的鑰匙」。怪物會追來，請以最短路線逃出。</li>
+                    <li>進入左側房間，取得右側發光的「假鼻子」。</li>
+                    <li>調查水槽會出現怪物，趕緊離開房間。</li>
+                    <li>走到區域深處，用「牢獄壹的鑰匙」打開最右側的房間，撿起「木製鑰匙」。</li>
+                    <li>回到剛才撿到「假鼻子」的房間。用「木製鑰匙」打開畫面左側的「沒收箱」，取得「銼刀」。</li>
+                    <li>進入區域深處最左側的房間。一進門右邊就能撿到「假嘴巴」。並在右深處的櫃子取得「裝有神祕液體的瓶子」。</li>
+                    <li>將「裝有神祕液體的瓶子」交給中央區域的怪物，可獲得「破爛的紙片」。</li>
+                    <li>根據「破爛的紙片」的提示，打開區域深處中央的門。在房間內取得「彎曲的樹枝」。</li>
+                    <li>進入區域深處最右側的房間，在左深處的牆壁使用「彎曲的樹枝」，取得「鐵鏟」。回到中央房間挖土，會發現通往地下的通道。</li>
+                    <li>下到地下後，水邊有發光物，撿起可增加一個項鍊。</li>
+                    <li>往左邊出口前進會出現怪物，請逃跑。在區域深處右側的房間取得「假眼睛」。</li>
+                    <li>在中央區域右前方的房間使用替身人偶，觸發事件。</li>
+                    <li>從地下逃出，取得「乳白色碎片」。</li>
+                </ol>
+
+                <br>
+                <h3>（５）與佐久間逃亡～洞穴</h3>
+                <ol class="guide-steps">
+                    <li>與佐久間會合，按照指示逃跑。途中記得撿起掉落的項鍊石頭。</li>
+                    <li>在岔路往上方的路走。</li>
+                    <li>橋斷了無法通行。折返時發現佐久間被夜光石困住。把項鍊的石頭交給佐久間。</li>
+                    <li>在岔路往下方走。會被怪物追，但只要跑過有夜光石的地方，怪物就不會再追來了。</li>
+                    <li>進入洞穴，前往右下方的區域，會看到天花板有光線照進來。調查後可與望月會合。</li>
+                    <li>回到佐久間被困住的地方，觸發事件。</li>
+                    <li>依照 下 → 上 → 左 → 右 的順序調查發光的石頭。</li>
+                </ol>
+
+                <br>
+                <h3>（６）搜索詩織 (結局分歧點)</h3>
+                <p>從這裡開始將<strong>操作須賀</strong>。<br>
+                須賀的行動將決定結局的分歧。如果想看所有結局，請在這裡存檔。<br>
+                影響結局的條件共有 <strong>3 個</strong>：</p>
+
+                <ol class="guide-steps">
+                    <li>
+                        <details style="cursor: pointer; display: inline-block; background: rgba(0,0,0,0.2); padding: 5px 10px; border-radius: 5px; border: 1px dashed #ff8792;">
+                            <summary style="font-weight: bold; color: #ff8792; outline: none; list-style: none;">⚠️ 點此查看「某個道具」的隱藏位置（嚴重劇透：建議先自行探索！）</summary>
+                            <span style="color: var(--text-primary); display: block; margin-top: 5px;">回到斷橋區域，調查左側的柵欄並前進。爬下繩梯進入洞穴，拿走桌上的<strong>「某個道具」</strong>。</span>
+                        </details>
+                        <br><span style="color: var(--accent-color);">（結局分歧條件 1）</span>
+                    </li>
+                    <li>回到岔路，一直往右走。消滅堵住出口的怪物並前進。</li>
+                    <li>與詩織會合後，在岔路往下方走。<br>在洞穴中，前往當初與望月會合的右下方區域，會發現水位上漲無法進入。<br>進入右上方的房間，切斷梯子的繩索，取得「梯子」。</li>
+                    <li>在洞穴入口附近，水流高低差的地方調查，可以架設梯子。</li>
+                    <li>進入左下方有台座的房間，繼續往深處房間走。<br>調查最左側的台階上，會出現<strong>是否呼救的選項</strong>。（結局分歧條件 2）<br>若選擇「呼救」，還會出現<strong>是否收下須賀給的夜光石的選項</strong>。（結局分歧條件 3）</li>
+                </ol>
+
+                <div class="ending-box">
+                    <h4>🌟 諾諾的專屬通關進度與結局 🌟</h4>
+                    
+                    <div class="alert warning" style="background: rgba(255, 215, 0, 0.1); border-color: rgba(255, 215, 0, 0.3); color: #ffd700;">
+                        <strong>給諾諾的提醒：</strong> 根據妳在 EP4-1 與 EP4-2 的實況進度，妳目前已經打出了 <strong>ED5</strong> 與 <strong>ED3</strong> 兩個結局囉！
+                        <details style="cursor: pointer; margin-top: 15px; background: rgba(0,0,0,0.3); padding: 12px; border-radius: 5px; border: 1px dashed #ff8792;">
+                            <summary style="font-weight: bold; color: #ff8792; outline: none; list-style: none; padding-left: 5px;">⚠️ 點此查看這兩次失敗的「關鍵原因」（嚴重劇透注意！）</summary>
+                            <div style="margin-top: 10px; line-height: 1.8;">這兩次的共同點在於，妳在切換成須賀視角時<strong style="color: #ff8792; font-size: 1.1em;">「都沒有拿走桌上的夜光石」</strong>！</div>
+                        </details>
+                    </div>
+
+                    <div class="ending-condition">
+                        <h5>🎮 諾諾已通關結局 1：【ED5 被破壞的約定，兌現的約定】</h5>
+                        <ul>
+                            <li><strong>Steam 攻略達成條件：</strong> 沒拿夜光石 ＋ 呼救</li>
+                            <li><strong>實況對應：</strong> 這是妳在 EP4-1 崩潰大哭的那個結局。</li>
+                        </ul>
+                        <div style="text-align: center; margin: 15px 0;">
+                            <img src="assets/steam_05.jpg" alt="ED5 畫面" style="max-width: 100%; border-radius: 8px; border: 1px solid var(--glass-border);">
+                        </div>
+                    </div>
+
+                    <div class="ending-condition mt-4">
+                        <h5>🎮 諾諾已通關結局 2：【ED3 約定的看守者】</h5>
+                        <ul>
+                            <li><strong>Steam 攻略達成條件：</strong> 沒拿夜光石 ＋ 不呼救</li>
+                            <li><strong>實況對應：</strong> 這是妳在 EP4-2 斷線重開後打出的結局，須賀選擇留下犧牲自己。</li>
+                        </ul>
+                        <div style="text-align: center; margin: 15px 0;">
+                            <img src="assets/steam_03.jpg" alt="ED3 畫面" style="max-width: 100%; border-radius: 8px; border: 1px solid var(--glass-border);">
+                        </div>
+                    </div>
+
+                    <div class="ending-condition mt-4" style="border-top: 1px dashed rgba(255,255,255,0.2); padding-top: 15px;">
+                        <details style="cursor: pointer; background: rgba(255,105,135,0.1); padding: 10px; border-radius: 8px; border: 1px dashed #ff8792;">
+                            <summary style="font-weight: bold; color: #ff8792; outline: none; list-style: none; font-size: 1.1rem;">🚨 點擊查看【隱藏彩蛋結局】情報（劇透警告！）</summary>
+                            <div style="margin-top: 15px;">
+                                <h5>✨ 隱藏彩蛋結局：【ED 不需要約定】</h5>
+                                <ul>
+                                    <li><strong>Steam 額外攻略達成條件：</strong> 必須打出所有 5 個基本結局！</li>
+                                    <li style="margin-top: 5px;"><strong>解鎖方式：</strong> 只要成功集齊 ED1～ED5，回到遊戲標題畫面後，這個特殊的隱藏彩蛋結局就會自動解鎖。</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="alert warning" style="background: rgba(69, 162, 158, 0.1); border-color: rgba(69, 162, 158, 0.3); color: #66fcf1; margin-top: 2rem;">
+                    <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem; color: #fff;">💡 諾諾專屬防卡關小筆記</h4>
+                    <p style="margin-top: 10px;"><strong>1. 關於後續解謎（步驟 6～12）：</strong> <br>這就是妳在 EP4-2 已經成功通關過的「洗骨頭」機關流程！這部分妳已經很棒地解開過了，只要拿到隱藏道具，後續解法照妳原本的印象再做一次即可！</p>
+                    <p style="margin-top: 15px; padding: 10px; border-left: 4px solid #ffd700; background: rgba(255,215,0,0.1); color: #ffd700;"><strong>💾 強烈建議：</strong><br>拿到隱藏道具後，請務必<strong>「額外存一個獨立的新檔案」</strong>！這樣妳之後只要讀取這個進度，就能輕鬆收割剩下的所有結局，不用再從頭跑一次冤枉路啦！</p>
+                    <p style="margin-top: 15px;"><strong>2. 解開妳的頭痛疑惑：</strong> <br>妳實況中一直苦惱「是不是要把那周圍的夜光石（小石頭）全部破壞掉？」</p>
+                    <details style="cursor: pointer; margin-top: 10px; background: rgba(0,0,0,0.3); padding: 10px; border-radius: 5px; border: 1px dashed #66fcf1;">
+                        <summary style="font-weight: bold; color: #66fcf1; outline: none; list-style: none; padding-left: 5px;">👀 點擊查看解答（防雷）</summary>
+                        <div style="margin-top: 10px; line-height: 1.8; color: var(--text-primary);">👉 <strong>答案是：完全不需要！</strong> 不用去管台階旁邊的那些小石頭，也千萬別去刻意撞怪物破壞身上的石頭。導向 ED1 的關鍵，從頭到尾都只藏在妳一開始錯過的那個隱藏區域裡！</div>
+                    </details>
+                </div>
+
+                <ol class="guide-steps" start="6">
+                    <li>選擇「不呼救」後，反覆調查右邊桌上的書，取得「老舊的鑰匙」。</li>
+                    <li>離開房間，打開左上方原本上鎖的門。</li>
+                    <li>進入左深處的房間，閱讀褪色的書。</li>
+                    <li>離開房間，在中央的水盆洗淨「乳白色的碎片」。</li>
+                    <li>走到水盆上方，將「乳白色的碎片」放入棺材。白色小孩幽靈出現後，調查並搬運棺材。</li>
+                    <li>回到有台座的房間，將棺材放到台座上，觸發事件。</li>
+                    <li>進入深處的房間，調查最左側的台階，與望月等人會合。→ <strong>抵達結局！</strong></li>
+                </ol>
+                
+                <p style="margin-top: 2rem; color: #b0e0e6; font-size: 0.95rem;"><em>註：本遊戲沒有所謂的「真假結局」，完全憑玩家自己的選擇導向不同結局。</em></p>
+                <details style="cursor: pointer; margin-top: 10px; background: rgba(255,215,0,0.1); padding: 15px; border-radius: 8px; border: 1px dashed #ffd700;">
+                    <summary style="font-weight: bold; color: #ffd700; outline: none; list-style: none;">🏆 點擊查看【ED1 兩人的約定】破關密碼（終極防雷！）</summary>
+                    <p style="margin-top: 10px; color: var(--text-primary); line-height: 1.6;"><strong>破關密碼：</strong>要打出 ED1 (兩人的約定)，必須在切換成須賀時<strong>「拿走道具」</strong>，並且在地下祭壇選擇<strong>「不呼救」</strong>！</p>
+                </details>
+
+                <details style="cursor: pointer; margin-top: 20px; background: rgba(255,105,135,0.1); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,105,135,0.4);">
+                    <summary style="font-weight: bold; color: #ff8792; outline: none; list-style: none;">🚨 【警告】遊戲全結局分歧條件總覽（包含極大劇透，請三思後點擊解鎖！）</summary>
+                    <div style="margin-top: 15px; color: var(--text-primary); line-height: 1.8; background: rgba(0,0,0,0.4); padding: 15px; border-radius: 5px;">
+                        <ul style="list-style-type: none; padding-left: 0;">
+                            <li style="margin-bottom: 5px;"><strong>ED1 &lt;兩人的約定&gt;：</strong> 拿了夜光石，不呼救</li>
+                            <li style="margin-bottom: 5px;"><strong>ED2 &lt;消失的約定&gt;：</strong> 拿了夜光石，呼救，不接受</li>
+                            <li style="margin-bottom: 5px;"><strong>ED3 &lt;約定的看守者&gt;：</strong> 沒拿夜光石，不呼救</li>
+                            <li style="margin-bottom: 5px;"><strong>ED4 &lt;他遵守的約定&gt;：</strong> 拿了夜光石，呼救，接受夜光石</li>
+                            <li style="margin-bottom: 5px;"><strong>ED5 &lt;被破壞的約定，兌現的約定&gt;：</strong> 沒拿夜光石，呼救</li>
+                        </ul>
+                        <p style="margin-top: 15px; font-size: 0.95rem; color: #b0e0e6; border-top: 1px dashed rgba(176,224,230,0.3); padding-top: 10px;">
+                            <em>※ 註：其中 ED1 和 ED3 在達成上述條件後，還需要反覆調查右邊桌上「被膠水黏上的書」來獲得鑰匙推進後續的祭壇機關劇情。</em>
+                        </p>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 霧雨飄散之森 繁中攻略網. Translated and designed for Nono.</p>
+    </footer>
+
+    <!-- Audio Element -->
+    <audio id="bgm" loop preload="auto" autoplay>
+        <source src="mp3/霧雨飄散之森 標題BGM_320k.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" title="回到頂端"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
